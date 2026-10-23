@@ -99,6 +99,16 @@
     <Compile Include="Tutorial4_6cs.cs" />
     <Compile Include="Tutorial4_7.cs" />
     <Compile Include="Tutorial4_8.cs" />
+    <Compile Include="Tutorial5_1.cs" />
+    <Compile Include="Tutorial5_10.cs" />
+    <Compile Include="Tutorial5_2.cs" />
+    <Compile Include="Tutorial5_3.cs" />
+    <Compile Include="Tutorial5_4.cs" />
+    <Compile Include="Tutorial5_5.cs" />
+    <Compile Include="Tutorial5_6.cs" />
+    <Compile Include="Tutorial5_7.cs" />
+    <Compile Include="Tutorial5_8.cs" />
+    <Compile Include="Tutorial5_9.cs" />
     <Compile Include="Uppercase.cs" />
     <Compile Include="User_Input.cs" />
     <Compile Include="While_Loop.cs" />

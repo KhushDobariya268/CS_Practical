@@ -11,9 +11,27 @@ namespace CS_practical
     {
         static void Main(string[] args)
         {
+            CS_practical.Class_Tutorial5_10.Tutorial5_10Main();
 
+            // CS_practical.Class_Tutorial5_9.Tutorial5_9Main();
 
-            CS_practical.Class_Tutorial4_10.Tutorial4_10Main();
+            // CS_practical.Class_Tutorial5_8.Tutorial5_8Main();
+
+            // CS_practical.Class_Tutorial5_7.Tutorial5_7Main();
+
+            //  CS_practical.Class_Tutorial5_6.Tutorial5_6Main();
+
+            // CS_practical.Class_Tutorial5_5.Tutorial5_5Main();
+
+            // CS_practical.Class_Tutorial5_4.Tutorial5_4Main();
+
+            // CS_practical.Class_Tutorial5_3.Tutorial5_3Main();
+
+            //  CS_practical.Class_Tutorial5_2.Tutorial5_2Main();
+
+            // CS_practical.Class_Tutorial5_1.Tutorial5_1Main(args);    
+
+            //  CS_practical.Class_Tutorial4_10.Tutorial4_10Main();
 
             // CS_practical.Class_Tutorial4_9.Tutorial4_9Main();
 
