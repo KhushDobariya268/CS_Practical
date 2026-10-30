@@ -11,7 +11,20 @@ namespace CS_practical
     {
         static void Main(string[] args)
         {
-            CS_practical.Class_Tutorial5_10.Tutorial5_10Main();
+
+            CS_practical.Class_Tutorial6_6.Tutorial6_6Main();
+
+            // CS_practical.Class_Tutorial6_5.Tutorial6_5Main();
+
+            // CS_practical.Class_Tutorial6_4.Tutorial6_4Main();
+
+            // CS_practical.Class_Tutorial6_3.Tutorial6_3Main();
+
+            // CS_practical.Class_Tutorial6_2.Tutorial6_2Main();
+
+            // CS_practical.Class_Tutorial6_1.Tutorial6_1Main();
+
+            // CS_practical.Class_Tutorial5_10.Tutorial5_10Main();
 
             // CS_practical.Class_Tutorial5_9.Tutorial5_9Main();
 
